@@ -1,0 +1,51 @@
+{
+  "collapse-filter": true,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": true,
+  "colorGroups": [
+    {
+      "query": "tag:#technique  ",
+      "color": {
+        "a": 1,
+        "rgb": 14374671
+      }
+    },
+    {
+      "query": "tag:#ioc  ",
+      "color": {
+        "a": 1,
+        "rgb": 3728661
+      }
+    },
+    {
+      "query": "tag:#actor  ",
+      "color": {
+        "a": 1,
+        "rgb": 12720089
+      }
+    },
+    {
+      "query": "tag:#report16  ",
+      "color": {
+        "a": 1,
+        "rgb": 13493775
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 1.28679833679834,
+  "lineSizeMultiplier": 1.63316008316008,
+  "collapse-forces": false,
+  "centerStrength": 0,
+  "repelStrength": 16.7359667359667,
+  "linkStrength": 1,
+  "linkDistance": 353,
+  "scale": 0.7132754626224418,
+  "close": true
+}
